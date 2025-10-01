@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narendra Modi — Biography & Political Career</title>
+  <link rel="stylesheet" href="ppp.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      background: #f8f9fa;
+    }
+    
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background: #f8f9fa;
+  }
+
+  .hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('modi3.jpg') center/cover no-repeat;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    max-height: 400px;
+  }
+
+  /* Responsive heading */
+  .hero h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);  /* scales with screen */
+    font-weight: 700;
+  }
+
+  /* Responsive subtitle */
+  .hero p {
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    margin-top: 10px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero img.profile-pic {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin-bottom: 20px;
+  }
+
+  .section-title {
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #343a40;
+  }
+
+
+    .hero img.profile-pic {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid white;
+      margin-bottom: 20px;
+    }
+    .section-title {
+      font-weight: bold;
+      margin-bottom: 30px;
+      text-align: center;
+      color: #343a40;
+    }
+    .timeline {
+      position: relative;
+      margin: 50px 0;
+      padding-left: 20px;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 30px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: #0d6efd;
+    }
+    .timeline-item {
+      position: relative;
+      margin-bottom: 40px;
+      padding-left: 60px;
+    }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: 22px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #0d6efd;
+      top: 0;
+    }
+    .timeline-item h5 {
+      margin-top: 0;
+      color: #0d6efd;
+    }
+    .footer {
+      background: #212529;
+      color: #ccc;
+      text-align: center;
+      padding: 20px 0;
+    }
+    .footer a {
+      color: #adb5bd;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <div class="container d-flex justify-content-around align-items-center flex-wrap" id="header-container">
+    
+    <!-- Image (hidden by default) -->
+    <img src="modi2.avif" alt="Narendra Modi" id="menu-img" class="headimg">
+
+    <!-- Name -->
+    <h1 id="main-title">Narendra Modi</h1>
+    
+    <!-- Bootstrap Navbar -->
+    <nav class="navbar navbar-expand-lg p-0">
+      <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <i class="fa fa-bars fa-lg"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto text-center w-100">
+          <li class="nav-item"><a class="nav-link active" href="Index.html">Home</a></li>
+          <!-- <li class="nav-item"><a class="nav-link " href="#about">About</a></li> -->
+          <li class="nav-item"><a class="nav-link" href="Biograghy.html">Biography</a></li>
+          
+          <li class="nav-item"><a class="nav-link" href="News.html">News & Timeline</a></li>
+          <li class="nav-item"><a class="nav-link" href="Video.html">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="Gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <select id="lang-select" aria-label="Language Switcher">
+      <option value="en">English</option>
+      <option value="hi">Hindi</option>
+    </select>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <img class="profile-pic" src="modi2.avif" alt="Narendra Modi">
+  <h1>Narendra Damodardas Modi</h1>
+  <p>Prime Minister of India | Leader of Change & Development</p>
+</section>
+
+
+<!-- About & Early Life -->
+<section class="container py-5">
+  <h2 class="section-title">About & Early Life</h2>
+  <div class="row g-4">
+    <div class="col-md-6">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <p><strong>Date of Birth:</strong> 17 September 1950 · Vadnagar, Gujarat</p>
+
+          <!-- Short intro always visible -->
+          <div id="bio-short">
+            <p>Narendra Modi is an Indian politician who has served as the prime minister of India since 2014. 
+            Modi was the chief minister of Gujarat from 2001 to 2014 and is the member of parliament (MP) for Varanasi. 
+            He is a member of the Bharatiya Janata Party (BJP) and of the Rashtriya Swayamsevak Sangh (RSS), a right-wing Hindutva volunteer organisation.</p>
+          </div>
+
+          <!-- Hidden expandable part -->
+          <div class="collapse" id="bio-more">
+            <p>Modi was born and raised in Vadnagar, Gujarat, where he completed his secondary education. 
+            He was introduced to the RSS at the age of eight, becoming a full-time worker for the organisation in Gujarat in 1971. 
+            The RSS assigned him to the BJP in 1985, and he rose through the party hierarchy, becoming general secretary in 1998.</p>
+
+            <p>In 2001, Modi was appointed chief minister of Gujarat and elected to the legislative assembly soon after. 
+            His administration was criticised for handling of the 2002 Gujarat riots, though later investigations found no evidence for prosecution. 
+            While his policies as CM were credited for encouraging economic growth, his administration was criticised for mixed progress in health and education.</p>
+
+            <p>In 2014, Modi led the BJP to a historic win in the general elections. 
+            His government introduced landmark initiatives such as “Make in India”, Swachh Bharat Abhiyan, Digital India, and Ujjwala Yojana. 
+            He was re-elected in 2019 and 2024 with significant mandates.</p>
+          </div>
+
+          <!-- Toggle Button -->
+          <button class="btn btn-primary btn-sm mt-2" type="button" data-bs-toggle="collapse" data-bs-target="#bio-more" aria-expanded="false" aria-controls="bio-more" id="readMoreBtn">
+            Read More
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 text-center">
+      <img src="Prime-Minister-Narendra-Modi-addressed-the-G20-Dig_1692433793101.webp" class="img-fluid rounded shadow" alt="Narendra Modi younger">
+    </div>
+  </div>
+</section>
+
+<!-- Political Career Timeline -->
+<section class="container py-5">
+  <h2 class="section-title">Political Journey & Career Timeline</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <h5>2001 – Becomes Chief Minister of Gujarat</h5>
+      <p>Modi is appointed Chief Minister of Gujarat in October 2001, replacing Keshubhai Patel. This begins his long tenure as CM.</p>
+    </div>
+    <div class="timeline-item">
+      <h5>2002 – First Election Victory & Controversy</h5>
+      <p>He contests his first election in February 2002 via a by-election to the Gujarat Legislative Assembly. During his time as CM, Gujarat witnessed the 2002 riots which drew national and international scrutiny.</p>
+    </div>
+    <div class="timeline-item">
+      <h5>2007 & 2012 – Re-elected as CM</h5>
+      <p>Under his leadership, BJP wins Gujarat Legislative Assembly elections in 2007 and 2012, strengthening his reputation as an effective administrator.</p>
+    </div>
+    <div class="timeline-item">
+      <h5>2014 – First Term as Prime Minister</h5>
+      <p>Modi led BJP to a strong victory in Lok Sabha elections and was sworn in as PM of India on 26 May 2014.</p>
+    </div>
+    <div class="timeline-item">
+      <h5>2019 – Second Term as Prime Minister</h5>
+      <p>Re-elected with even larger mandate; BJP wins again nationally, continuing development and reform agendas.</p>
+    </div>
+    <div class="timeline-item">
+      <h5>2024 – Third Term and Recent Mandate</h5>
+      <p>In June 2024, Modi sworn in for a third consecutive term. His party (and alliance) retained sufficient seats to form government.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Achievements & Vision -->
+<section class="container py-5">
+  <h2 class="section-title">Achievements & Vision for the Nation</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="modi3.jpg" class="card-img-top" alt="Ayushman Bharat">
+        <div class="card-body">
+          <h5 class="card-title">Ayushman Bharat</h5>
+          <p class="card-text">One of the world's largest healthcare programs, covering millions of Indians with affordable healthcare.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="modi2.avif" class="card-img-top" alt="Swachh Bharat Abhiyan">
+        <div class="card-body">
+          <h5 class="card-title">Swachh Bharat Abhiyan</h5>
+          <p class="card-text">Clean India mission: massive campaigns for clean roads, sanitation and toilets across India.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="Prime-Minister-Narendra-Modi-addressed-the-G20-Dig_1692433793101.webp" class="card-img-top" alt="International Yoga Day">
+        <div class="card-body">
+          <h5 class="card-title">International Yoga Day</h5>
+          <p class="card-text">Promoted yoga globally, marking June 21 as International Yoga Day in the United Nations.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-4 text-center">
+    <h5>Vision</h5>
+    <p>“Sabka Saath, Sabka Vikas, Sabka Vishwas” – inclusive growth, development, trust. Strengthen infrastructure, health, education, and ensure governance with transparency.</p>
+  </div>
+</section>
+
+<!-- Contact / Connect -->
+<section class="container py-5 text-center">
+  <h2 class="section-title">Connect with Shri Narendra Modi</h2>
+  <p>Email: <a href="mailto:contact@narendramodi.in">contact@narendramodi.in</a></p>
+  <div>
+    <a href="https://twitter.com/narendramodi" class="btn btn-outline-primary btn-sm m-1">Twitter</a>
+    <a href="https://www.instagram.com/narendramodi/" class="btn btn-outline-primary btn-sm m-1">Instagram</a>
+    <a href="https://www.facebook.com/narendramodi" class="btn btn-outline-primary btn-sm m-1">Facebook</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>&copy; 2025 Shri Narendra Modi | Serving with Vision & Commitment</p>
+</footer>
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>
